@@ -1,0 +1,4 @@
+# Import class trong model
+from app.models.patient import Patient
+from app.models.doctor import Doctor
+from app.models.appointment import Appointment
